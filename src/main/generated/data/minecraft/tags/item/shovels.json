@@ -1,0 +1,26 @@
+{
+  "values": [
+    "tools_complement:iron_excavator",
+    "tools_complement:gold_excavator",
+    "tools_complement:diamond_excavator",
+    "tools_complement:netherite_excavator",
+    "tools_complement:copper_shovel",
+    "tools_complement:copper_excavator",
+    "tools_complement:tin_shovel",
+    "tools_complement:tin_excavator",
+    "tools_complement:lead_shovel",
+    "tools_complement:lead_excavator",
+    "tools_complement:silver_shovel",
+    "tools_complement:silver_excavator",
+    "tools_complement:nickel_shovel",
+    "tools_complement:nickel_excavator",
+    "tools_complement:bronze_shovel",
+    "tools_complement:bronze_excavator",
+    "tools_complement:electrum_shovel",
+    "tools_complement:electrum_excavator",
+    "tools_complement:invar_shovel",
+    "tools_complement:invar_excavator",
+    "tools_complement:constantan_shovel",
+    "tools_complement:constantan_excavator"
+  ]
+}

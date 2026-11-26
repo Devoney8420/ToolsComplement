@@ -1,0 +1,15 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "CoFH - Don't Be A Jerk (Learn, Don't Steal)"
+
+[[mods]]
+modId = "tools_complement_tests"
+version = "1"
+displayName = "Tool's Complement Tests"
+
+[[dependencies.tools_complement_tests]]
+modId = "tools_complement"
+type = "required"
+versionRange = "[4.0.0,)"
+ordering = "AFTER"
+side = "BOTH"

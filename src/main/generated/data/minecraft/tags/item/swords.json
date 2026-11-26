@@ -1,0 +1,26 @@
+{
+  "values": [
+    "tools_complement:iron_knife",
+    "tools_complement:gold_knife",
+    "tools_complement:diamond_knife",
+    "tools_complement:netherite_knife",
+    "tools_complement:copper_sword",
+    "tools_complement:copper_knife",
+    "tools_complement:tin_sword",
+    "tools_complement:tin_knife",
+    "tools_complement:lead_sword",
+    "tools_complement:lead_knife",
+    "tools_complement:silver_sword",
+    "tools_complement:silver_knife",
+    "tools_complement:nickel_sword",
+    "tools_complement:nickel_knife",
+    "tools_complement:bronze_sword",
+    "tools_complement:bronze_knife",
+    "tools_complement:electrum_sword",
+    "tools_complement:electrum_knife",
+    "tools_complement:invar_sword",
+    "tools_complement:invar_knife",
+    "tools_complement:constantan_sword",
+    "tools_complement:constantan_knife"
+  ]
+}

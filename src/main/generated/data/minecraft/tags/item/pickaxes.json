@@ -1,0 +1,26 @@
+{
+  "values": [
+    "tools_complement:iron_hammer",
+    "tools_complement:gold_hammer",
+    "tools_complement:diamond_hammer",
+    "tools_complement:netherite_hammer",
+    "tools_complement:copper_pickaxe",
+    "tools_complement:copper_hammer",
+    "tools_complement:tin_pickaxe",
+    "tools_complement:tin_hammer",
+    "tools_complement:lead_pickaxe",
+    "tools_complement:lead_hammer",
+    "tools_complement:silver_pickaxe",
+    "tools_complement:silver_hammer",
+    "tools_complement:nickel_pickaxe",
+    "tools_complement:nickel_hammer",
+    "tools_complement:bronze_pickaxe",
+    "tools_complement:bronze_hammer",
+    "tools_complement:electrum_pickaxe",
+    "tools_complement:electrum_hammer",
+    "tools_complement:invar_pickaxe",
+    "tools_complement:invar_hammer",
+    "tools_complement:constantan_pickaxe",
+    "tools_complement:constantan_hammer"
+  ]
+}
