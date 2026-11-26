@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "cofh_core:flag_set",
+      "flag": "tools_complement:constantan_tools"
+    },
+    {
+      "type": "cofh_core:tag_exists",
+      "tag": "c:ingots/constantan"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "X": {
+      "tag": "c:ingots/constantan"
+    },
+    "Y": {
+      "tag": "c:storage_blocks/constantan"
+    }
+  },
+  "pattern": [
+    "XYX",
+    "X#X",
+    " # "
+  ],
+  "result": {
+    "id": "tools_complement:constantan_hammer"
+  }
+}

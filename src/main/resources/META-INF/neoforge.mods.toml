@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+issueTrackerURL = "https://github.com/cofh/feedback"
+license = "CoFH - Don't Be A Jerk (Learn, Don't Steal)"
+
+[[mods]]
+modId = "tools_complement"
+version = "${mod_version}"
+displayName = "Tool's Complement"
+updateJSONURL = "https://raw.github.com/cofh/version/main/tools_complement/update.json"
+displayURL = "https://teamcofh.com/"
+logoFile = "logo.png"
+itemIcon = "tools_complement:diamond_sickle"
+credits = "Team CoFH"
+authors = "King Lemming"
+description = '''
+Adds Armor and Tool sets in various vanilla and modded materials!
+
+Any given set can be disabled in the config and will only appear if the appropriate material is available.
+
+Suitable for both lightly and heavily modded worlds.
+'''
+[[dependencies.tools_complement]]
+modId = "minecraft"
+type = "required"
+versionRange = "[${mc_version}]"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tools_complement]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.tools_complement]]
+modId = "cofh_core"
+type = "required"
+versionRange = "${cofh_core_version_range}"
+ordering = "AFTER"
+side = "BOTH"

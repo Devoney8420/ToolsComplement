@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "cofh_core:flag_set",
+      "flag": "tools_complement:silver_tools"
+    },
+    {
+      "type": "cofh_core:tag_exists",
+      "tag": "c:ingots/silver"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "X": {
+      "tag": "c:ingots/silver"
+    },
+    "Y": {
+      "tag": "c:storage_blocks/silver"
+    }
+  },
+  "pattern": [
+    "XYX",
+    "X#X",
+    " # "
+  ],
+  "result": {
+    "id": "tools_complement:silver_hammer"
+  }
+}

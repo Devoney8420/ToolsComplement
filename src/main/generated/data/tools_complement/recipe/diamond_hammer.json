@@ -1,0 +1,33 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "cofh_core:flag_set",
+      "flag": "tools_complement:diamond_tools"
+    },
+    {
+      "type": "cofh_core:tag_exists",
+      "tag": "c:gems/diamond"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "X": {
+      "tag": "c:gems/diamond"
+    },
+    "Y": {
+      "tag": "c:storage_blocks/diamond"
+    }
+  },
+  "pattern": [
+    "XYX",
+    "X#X",
+    " # "
+  ],
+  "result": {
+    "id": "tools_complement:diamond_hammer"
+  }
+}

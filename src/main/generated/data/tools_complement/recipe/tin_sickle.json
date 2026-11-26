@@ -1,0 +1,26 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "cofh_core:tag_exists",
+      "tag": "c:ingots/tin"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "minecraft:stick"
+    },
+    "X": {
+      "tag": "c:ingots/tin"
+    }
+  },
+  "pattern": [
+    " X ",
+    "  X",
+    "#X "
+  ],
+  "result": {
+    "id": "tools_complement:tin_sickle"
+  }
+}
