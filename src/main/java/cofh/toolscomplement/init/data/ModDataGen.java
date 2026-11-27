@@ -6,13 +6,13 @@ import cofh.toolscomplement.init.data.providers.ModTagsProvider;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.data.PackOutput;
 import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
 
 import static cofh.lib.util.constants.ModIds.ID_TOOLS_COMPLEMENT;
 
-@Mod.EventBusSubscriber (bus = Mod.EventBusSubscriber.Bus.MOD, modid = ID_TOOLS_COMPLEMENT)
+@EventBusSubscriber(modid = ID_TOOLS_COMPLEMENT)
 public class ModDataGen {
 
     @SubscribeEvent
@@ -26,7 +26,7 @@ public class ModDataGen {
         gen.addProvider(event.includeServer(), blockTags);
         gen.addProvider(event.includeServer(), new ModTagsProvider.Item(output, event.getLookupProvider(), blockTags.contentsGetter(), exFileHelper));
 
-        gen.addProvider(event.includeServer(), new ModRecipeProvider(output));
+        gen.addProvider(event.includeServer(), new ModRecipeProvider(output, event.getLookupProvider()));
 
         gen.addProvider(event.includeClient(), new ModItemModelProvider(output, exFileHelper));
     }

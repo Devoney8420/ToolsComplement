@@ -1,10 +1,19 @@
 package cofh.toolscomplement.init.data.providers;
 
+import cofh.core.common.item.SickleItem;
 import cofh.lib.init.tags.ItemTagsCoFH;
+import cofh.toolscomplement.init.registries.ModItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.data.tags.TagsProvider;
+import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.ArmorItem;
+import net.minecraft.world.item.AxeItem;
+import net.minecraft.world.item.HoeItem;
+import net.minecraft.world.item.PickaxeItem;
+import net.minecraft.world.item.ShovelItem;
+import net.minecraft.world.item.SwordItem;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
@@ -41,6 +50,32 @@ public class ModTagsProvider {
         @SuppressWarnings ("unchecked")
         @Override
         protected void addTags(HolderLookup.Provider pProvider) {
+
+            // Vanilla enchantment tags include the standard tool and armor categories.
+            for (var holder : ModItems.CREATIVE_TAB_ITEMS) {
+                switch (holder.value()) {
+                    case ArmorItem armor -> {
+                        switch (armor.getType()) {
+                            case HELMET -> tag(ItemTags.HEAD_ARMOR).add(armor);
+                            case CHESTPLATE -> tag(ItemTags.CHEST_ARMOR).add(armor);
+                            case LEGGINGS -> tag(ItemTags.LEG_ARMOR).add(armor);
+                            case BOOTS -> tag(ItemTags.FOOT_ARMOR).add(armor);
+                            case BODY -> { }
+                        }
+                    }
+                    case AxeItem axe -> tag(ItemTags.AXES).add(axe);
+                    case HoeItem hoe -> tag(ItemTags.HOES).add(hoe);
+                    case PickaxeItem pickaxe -> tag(ItemTags.PICKAXES).add(pickaxe);
+                    case ShovelItem shovel -> tag(ItemTags.SHOVELS).add(shovel);
+                    case SwordItem sword -> tag(ItemTags.SWORDS).add(sword);
+                    case SickleItem sickle -> {
+                        tag(ItemTags.MINING_ENCHANTABLE).add(sickle);
+                        tag(ItemTags.MINING_LOOT_ENCHANTABLE).add(sickle);
+                        tag(ItemTags.DURABILITY_ENCHANTABLE).add(sickle);
+                    }
+                    default -> { }
+                }
+            }
 
             tag(ItemTagsCoFH.ARMOR_COPPER).add(
                     ITEMS.get("copper_boots"),

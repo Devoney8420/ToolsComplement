@@ -4,6 +4,7 @@ import cofh.lib.common.conditions.FlagSetCondition;
 import cofh.lib.common.conditions.TagExistsCondition;
 import cofh.lib.init.data.RecipeProviderCoFH;
 import cofh.lib.init.tags.ItemTagsCoFH;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeOutput;
@@ -13,14 +14,16 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.neoforged.neoforge.common.Tags;
 
+import java.util.concurrent.CompletableFuture;
+
 import static cofh.lib.util.constants.ModIds.ID_TOOLS_COMPLEMENT;
 import static cofh.toolscomplement.ToolsComplement.ITEMS;
 
 public class ModRecipeProvider extends RecipeProviderCoFH {
 
-    public ModRecipeProvider(PackOutput output) {
+    public ModRecipeProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
 
-        super(output, ID_TOOLS_COMPLEMENT);
+        super(output, ID_TOOLS_COMPLEMENT, registries);
     }
 
     @Override
